@@ -10,7 +10,7 @@ specifiers:
   karma: 6.4.4
   karma-firefox-launcher: 2.1.3
   karma-jasmine: 5.1.0
-  markdown-it-emoji: 3.1.0
+  markdown-it-emoji: 3.1.1
   mocha: 10.8.2
   pinst: 3.0.0
   prettier: 3.10.3
@@ -30,7 +30,7 @@ devDependencies:
   karma: 6.4.4
   karma-firefox-launcher: 2.1.3
   karma-jasmine: 5.1.0_karma@6.4.4
-  markdown-it-emoji: 3.1.0
+  markdown-it-emoji: 3.1.1
   mocha: 10.8.2
   pinst: 3.0.0
   prettier: 3.10.3
@@ -1704,8 +1704,8 @@ packages:
       '@jridgewell/sourcemap-codec': 1.4.15
     dev: true
 
-  /markdown-it-emoji/3.1.0:
-    resolution: {integrity: sha512-NhmMEH2ywduD4Nty1E8uB5NqfLhAT1VR0dyvoJyStKOqCzbZmVdn/+8wj7zpDsb/fLBikpCPsWwxqKlvMmbz4g==}
+  /markdown-it-emoji/3.1.1:
+    resolution: {integrity: sha512-fPg588JGBFSjpJ/Zxj3byswYymUkV/HiSei/p7jK0z1aVVz4tSEjAo3FV3XtGAHEb7v10cQr4drOjp0by8mzzQ==}
     dev: true
 
   /media-typer/0.3.0:
